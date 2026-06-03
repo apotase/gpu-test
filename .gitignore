@@ -1,0 +1,5 @@
+gpu_check_logs*/
+gpu_check_logs_gpu_burn_*/
+tools/
+nvquery_test.*
+*.log
